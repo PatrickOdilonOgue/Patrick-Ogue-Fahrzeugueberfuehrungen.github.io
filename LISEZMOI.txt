@@ -1,0 +1,16 @@
+SITE GITHUB - PATRICK OGUE FAHRZEUGÜBERFÜHRUNGEN
+
+Fichiers : index.html, impressum.html, datenschutz.html, kontakt.vcf, visitenkarte.html (carte de visite)
+
+AVANT DE PUBLIER
+1. Ouvre impressum.html et remplace la zone surlignée par ton USt-ID, ou supprime la section si tu n'en as pas.
+2. Vérifie que ton adresse c/o et ton e-mail sont corrects. La page sera publique.
+
+PUBLICATION (GitHub Pages)
+1. Sur github.com, crée un dépôt PUBLIC nommé NOMUTILISATEUR.github.io (remplace par ton nom d'utilisateur).
+   L'adresse du site sera alors https://NOMUTILISATEUR.github.io/ : courte, donc facile à mettre en QR code.
+2. "Add file" > "Upload files" : envoie index.html, impressum.html, datenschutz.html et kontakt.vcf. Valide avec "Commit changes".
+3. Dans "Settings" > "Pages", choisis la branche "main" et le dossier "/ (root)", puis "Save". Le site est en ligne après 1 à 2 minutes.
+4. Envoie l'adresse à Claude : il fabriquera le QR code et la carte de visite finale en PDF.
+
+NE PAS ENVOYER visitenkarte.html sur GitHub : c'est la maquette de la carte, à imprimer.
